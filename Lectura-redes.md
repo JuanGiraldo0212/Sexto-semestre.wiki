@@ -70,5 +70,7 @@ Proporciona un flujo de datos entre dos equipos, para el nivel superior. Asegura
 ### Nivel de aplicacion:
 En este nivel se ejecuta el procesamiento final sobre los datos segun la operacion que se desee realizar sobre ellos. Los protocolos utilizados en este nivel son, SMTP, FTP, SNMP, Telnet.
 
-* El protocolo Telnet permite convertir la maquina del usuario en una terminal de la maquina remota
+* El protocolo Telnet permite convertir la maquina del usuario en una terminal de la maquina remota.
+* El protocolo FTP define los procedimientos para la transferencia de archivos entre dos maquinas, tambien aisla el usuario de las variaciones en los sistemas de almacenamiento de archivos y por ultimo transfiere datos de forma confiable y eficiente.
+
 
