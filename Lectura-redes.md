@@ -73,4 +73,9 @@ En este nivel se ejecuta el procesamiento final sobre los datos segun la operaci
 * El protocolo Telnet permite convertir la maquina del usuario en una terminal de la maquina remota.
 * El protocolo FTP define los procedimientos para la transferencia de archivos entre dos maquinas, tambien aisla el usuario de las variaciones en los sistemas de almacenamiento de archivos y por ultimo transfiere datos de forma confiable y eficiente.
 
+## Direcciones IP:
+Se utiliza la direccion IP para identificar a cada uno de los dispositivos que se encuentran en una red y tambien suministra informacion necesaria para la localizacion del equipo dentro de la misma. Despues de tener las IP se tiene que 
+definir el procedimiento de enrutamiento
 
+### Direccionamiento en internet:
+Una direccion IP debe identificar a un dispositivo unico y debe de tener un formato uniforme. En la version 4 del protocolo IP la direccion esta formada por 32 bits organizados en octetos.
