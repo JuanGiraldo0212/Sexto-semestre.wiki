@@ -37,4 +37,38 @@ Establece y termina la relacion de comunicacion en una forma ordenada, aspecto q
 Es el traductor de red, convierte la informacion del nivel de aplicacion a un formato intermedio y viceversa. Aqui se efectua la compresion de datos para reducir el numero de bits que necesitan transmitirse. 
 
 ### Nivel de aplicacion:
-El usuario lo utiliza para su interaccion con el software y hardware subyacente en la red. 
+El usuario lo utiliza para su interaccion con el software y hardware subyacente en la red.
+
+
+## Pila de protocolos TCP/IP:
+* Es un grupo de protocolos, que pueden utilizarse para comunicarse a travez de cualquier grupo de redes interconectadas y funciona para redes LAN y WAN.
+* Significa Transmition Control Protocol/Internet Protocol.
+* Es una norma independiente de la plataforma que permite conectar diferentes computadores, con distintos sistemas operativos y diferentes redes.
+* Soluciona el problema de como pueden intercambiar datos dos sistemas conectados a la misma intranet, pero pertenecientes a diferentes redes fisicas.
+
+Dentro de la arquitectura TCP/IP pueden identificarse ciertos niveles:
+* Nivel de enlace (Interfaz con el nivel fisico)
+* Nivel de red (Manejo y enrutamiento de DATAGRAMAS)
+* Nivel de transporte (Permite el transporte confiable o no confiable de datos)
+* Nivel de aplicacion (Provee los servicios de red)
+
+### Nivel de enlace:
+Se encuentra conformado por la tarjeta de red correspondiente en el computador y el software necesario para hacer el enlaze con el sistema operativo.
+
+### Nivel de red:
+Se encarga del movimiento de los paquetes a travez de la red. Los principales protocolos de esta capa son, IP, ICMP, IGMP.
+
+* El protocolo IP es no orientado a conexion, responsable de proveer las funciones que permiten liberar un paquete desde una fuente a un destino, sobre un sistema interconectado de redes. Ip no garantiza la entrega de los datos; siempre hace su mayor esfuerzo por entregarlos al receptor, pero en el camino los paquetes pueden perderse.
+* El protocolo ICMP es un protocolo de soporte que utiliza IP para transmitir informacion de control y de errores acerca de las transmisiones de paquetes IP.
+
+### Nivel de transporte:
+Proporciona un flujo de datos entre dos equipos, para el nivel superior. Asegura la confiabilidad de los datos y entre dos equipos TCP/IP. Los dos protocolos que conforma este nivel son, TCP y UDP.
+
+* El protocolo TPC provee comunicaciones confiables, orientadas a conexion. Se establece una sesion antes de que los dispositivos puedan empezar a intercambiar datos. TCP utiliza flujo de bytes, estos flujos se dividen en segmentos TCP y son transmitidos utilizando el protocolo IP. TCP asigna un numero de secuencia a estos segmentos para lograr confiabilidad. TCP utiliza puertos logicos para indetificar aplicaciones.
+* El protocolo UDP provee comunicaciones no orientadas a conexion y no garantiza la entrega de los paquetes, se utiliza un sobre para enviar la informacion y poder distingir entre multiples procesos.
+
+### Nivel de aplicacion:
+En este nivel se ejecuta el procesamiento final sobre los datos segun la operacion que se desee realizar sobre ellos. Los protocolos utilizados en este nivel son, SMTP, FTP, SNMP, Telnet.
+
+* El protocolo Telnet permite convertir la maquina del usuario en una terminal de la maquina remota
+
