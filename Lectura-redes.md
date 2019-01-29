@@ -3,16 +3,16 @@ Es un modelo de referencia para la interconexion de sistemas abiertos OSI (Open 
 
 
 Acceso de las aplicaciones a los servicios de comunicacion
-* Nivel de aplicacion (Inicia o acepta una peticion)
+* Nivel de aplicacion (Inicia o acepta una peticion) 
 * Nivel de presentacion (Agrega informacion de formato y codificacion al paquete)
 * Nivel de sesion (Agrega informacion de flujo de trafico para saber cuando se envia el paquete)
-* Nivel de transporte (Agrega informacion de control de errores, y crea los paquetes)
-* Nivel de red (Agrega al paquete informacion de direccion y secuencia)
+* Nivel de transporte (Agrega informacion de control de errores, y crea los paquetes) Segmentos, puertos
+* Nivel de red (Agrega al paquete informacion de direccion y secuencia) Datagramas/Paquetes Dir IP-4,6 32bits 128bits
 
 
 Medio fisico de la red y las tareas relacionadas
-* Nivel de enlace (Agrega informacion de comprobacion de errores y prepara los datos para la conexion fisica)
-* Nivel fisico (Envia los paquetes como una secuencia de bit)
+* Nivel de enlace (Agrega informacion de comprobacion de errores y prepara los datos para la conexion fisica) Tramas/Frames Dir MAC 48 bits
+* Nivel fisico (Envia los paquetes como una secuencia de bit) Bits 
 
 Cada nivel proporciona algun servicio o accion que prepara a los datos para entregarlos, los niveles estan separados entre si por interfaces, todas las peticiones pasan de un nivel a otro a travez de una interfaz.
 
